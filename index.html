@@ -1,13 +1,65 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>khatchapuridze</title>
+    <title>Kvinikadze Portfolio</title>
+    <link rel="stylesheet" href="/src/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Varela+Round&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.ts"></script>
+    <header class="top-navigation">
+      <nav class="main-navigation">
+        <div class="navigation-container">
+          <a href="#home" class="brand-identity">
+            <span class="brand-text">Kvinikadze</span>
+          </a>
+          <div class="navigation-links">
+            <a href="#home" class="navigation-link active">Home</a>
+            <a href="#about" class="navigation-link">About</a>
+            <a href="#projects" class="navigation-link">Projects</a>
+            <a href="#contact" class="navigation-link">Contact</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <section id="home" class="hero-floating">
+      <div class="floating-bg">
+        <div class="floating-elements">
+          <div class="float-shape shape-1"></div>
+          <div class="float-shape shape-2"></div>
+          <div class="float-shape shape-3"></div>
+        </div>
+        <div class="hero-floating-content">
+          <div class="cloud-placeholder">
+            <div class="profile-orb">
+              <img
+                src="https://cdn-icons-png.freepik.com/512/11498/11498793.png"
+                alt="Kvinikadze Profile"
+              />
+            </div>
+          </div>
+          <div class="floating-text">
+            <h1 class="floating-title">
+              Hello, I'm <span class="highlight">Kvinikadze</span>
+            </h1>
+            <p class="floating-description">
+              A creative front-end developer who turns ideas into elegant
+              digital experiences.
+            </p>
+            <div class="floating-actions">
+              <a href="#projects" class="floating-button primary"
+                >View My Work</a
+              >
+              <a href="#contact" class="floating-button secondary">Contact</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </body>
 </html>
