@@ -249,6 +249,251 @@ body {
   color: var(--orange-main);
 }
 
+/* ===== ABOUT SECTION ===== */
+.about-floating {
+  padding: 8rem 2rem;
+  background: linear-gradient(135deg, var(--bg-light) 0%, #e8e8e8 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.about-floating::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url("https://www.transparenttextures.com/patterns/cubes.png");
+  opacity: 0.05;
+}
+
+.floating-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 1;
+}
+
+.floating-text-content {
+  flex: 1;
+  min-width: 300px;
+}
+
+.floating-text-content h2 {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  color: var(--orange-main);
+  margin-bottom: 1.5rem;
+  letter-spacing: 1px;
+}
+
+.floating-text-content p {
+  font-size: 1.2rem;
+  line-height: 1.7;
+  color: var(--text-dark);
+  margin-bottom: 2rem;
+}
+
+.floating-skills {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.skill-bubble {
+  background: var(--orange-main);
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border-radius: 50px;
+  font-weight: 500;
+  font-size: 0.9rem;
+  animation: bubbleFloat 0.6s ease-out forwards;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.skill-bubble:nth-child(1) { animation-delay: 0.1s; }
+.skill-bubble:nth-child(2) { animation-delay: 0.2s; }
+.skill-bubble:nth-child(3) { animation-delay: 0.3s; }
+.skill-bubble:nth-child(4) { animation-delay: 0.4s; }
+.skill-bubble:nth-child(5) { animation-delay: 0.5s; }
+
+@keyframes bubbleFloat {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.floating-visual {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 300px;
+}
+
+.floating-orb {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(230, 126, 34, 0.1), rgba(211, 84, 0, 0.1));
+  border: 3px solid rgba(230, 126, 34, 0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 20px 60px rgba(230, 126, 34, 0.2);
+  animation: orbFloat 5s ease-in-out infinite;
+  transition: transform 0.3s ease;
+}
+
+.floating-orb:hover {
+  transform: scale(1.05);
+}
+
+.floating-orb img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  filter: drop-shadow(0 5px 15px rgba(0, 0, 0, 0.2));
+}
+
+@keyframes orbFloat {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-15px) rotate(180deg);
+  }
+}
+
+/* ===== PROJECTS SECTION ===== */
+.projects-floating {
+  padding: 8rem 2rem;
+  background: linear-gradient(135deg, var(--orange-main), var(--orange-dark));
+  color: white;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.projects-floating::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.projects-floating h2 {
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  margin-bottom: 4rem;
+  position: relative;
+  z-index: 1;
+  letter-spacing: 2px;
+}
+
+.floating-projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.floating-project-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  padding: 2.5rem;
+  transition: all 0.4s ease;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  animation: cardSlideIn 0.8s ease-out forwards;
+  opacity: 0;
+  transform: translateY(50px);
+}
+
+.floating-project-card:nth-child(1) { animation-delay: 0.1s; }
+.floating-project-card:nth-child(2) { animation-delay: 0.2s; }
+.floating-project-card:nth-child(3) { animation-delay: 0.3s; }
+
+@keyframes cardSlideIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.floating-project-card:hover {
+  transform: translateY(-10px) rotate(2deg);
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.floating-project-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  letter-spacing: 1px;
+}
+
+.floating-project-card p {
+  font-size: 1rem;
+  line-height: 1.6;
+  opacity: 0.9;
+  margin-bottom: 2rem;
+}
+
+.project-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.project-btn {
+  padding: 0.8rem 1.5rem;
+  border-radius: 25px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.project-btn.live {
+  background: white;
+  color: var(--orange-main);
+  border: 2px solid white;
+}
+
+.project-btn.live:hover {
+  background: var(--orange-main);
+  color: white;
+  transform: translateY(-3px);
+}
+
+.project-btn.code {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.project-btn.code:hover {
+  background: white;
+  color: var(--orange-main);
+  transform: translateY(-3px);
+}
+
 /* ======== RESPONSIVE ======== */
 @media (max-width: 768px) {
   .navigation-container {
