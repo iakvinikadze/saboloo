@@ -14,3 +14,12 @@ document.querySelectorAll(".navigation-link").forEach((link) => {
     navLinks.classList.remove("active");
   });
 });
+
+// ===== FAKE CONTACT FORM SUBMISSION =====
+const contactForm = document.querySelector('.contact-form');
+
+contactForm.addEventListener('submit', (e) => {
+  e.preventDefault();
+  alert('Thank you! Your message has been sent successfully.');
+  contactForm.reset();
+});
